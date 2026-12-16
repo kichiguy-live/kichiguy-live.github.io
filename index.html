@@ -160,6 +160,142 @@ body>.top,body>header,body>nav,body>main,body>footer{position:relative;z-index:1
 body>.modalbg{position:fixed!important;inset:0!important;z-index:3000!important}
 @media(max-width:700px){#kichiguy-fog{opacity:.57}#kichiguy-fog .fog-bank{filter:blur(30px)}}
 @media(prefers-reduced-motion:reduce){#kichiguy-fog .fog-bank{animation:none;will-change:auto}}
+
+/* KiCHiGUY LIVE — RAINBOW OVERDRIVE V3 / background only */
+#kichiguy-fog{
+  opacity:1;
+  background:
+    radial-gradient(ellipse at 0% 10%,#ff39aa 0%,#b40c86 14%,#531071 29%,transparent 52%),
+    radial-gradient(ellipse at 100% 8%,#5b72ff 0%,#5021ce 17%,transparent 43%),
+    radial-gradient(ellipse at 100% 54%,#17e6d6 0%,#007bcc 17%,#122b95 32%,transparent 55%),
+    radial-gradient(ellipse at 0% 70%,#ff429d 0%,#9c13e8 17%,#451395 35%,transparent 57%),
+    radial-gradient(ellipse at 92% 100%,#ffb22c 0%,#e24e70 12%,#471fa8 32%,transparent 50%),
+    radial-gradient(ellipse at 20% 106%,#27c9a5 0%,#163faa 28%,transparent 48%),
+    #100926;
+}
+#kichiguy-fog .fog-bank{
+  position:absolute;
+  inset:-12vh -14vw;
+  width:auto;
+  height:auto;
+  border-radius:0;
+  filter:none;
+  will-change:auto;
+  pointer-events:none;
+  animation:none;
+}
+/* Intense, broad, chromatic light beams. */
+#kichiguy-fog .fog-bank:nth-child(1){
+  inset:-18vh -22vw;
+  opacity:.96;
+  background:
+    linear-gradient(130deg,transparent 7%,#ff005d00 8%,#fc066fa6 10%,#ff55b5 11.7%,#ffe2f8 12.25%,#ff36c5 12.9%,#b912f780 15%,transparent 18%),
+    linear-gradient(130deg,transparent 20%,#b000ff00 21%,#9229ffa0 23%,#c663ff 24.2%,#ffd4ff 24.7%,#8e2dffae 25.5%,transparent 29%),
+    linear-gradient(130deg,transparent 62%,#007dff00 63%,#157cff8c 66%,#4eecff 67.6%,#ddffff 68.15%,#0bf9d9 68.8%,#04bca369 71%,transparent 75%),
+    linear-gradient(130deg,transparent 78%,#13edac00 79%,#64ff9f80 80.8%,#afff84 81.7%,#fff4a6 82.3%,#ffb027bf 83.1%,#ff6c8f6c 85.4%,transparent 89%),
+    linear-gradient(34deg,transparent 16%,#ff5b0000 17%,#ff8a2075 18.4%,#ffe3a6 19.2%,#ff3aaf9b 20%,transparent 22.8%);
+  animation:kichi-rainbow-sweep 25s ease-in-out infinite alternate;
+}
+/* Sweeping aurora arcs, intersecting energy lines and a subtle circuit grid. */
+#kichiguy-fog .fog-bank:nth-child(2){
+  inset:-18vh -18vw;
+  opacity:.85;
+  background:
+    radial-gradient(ellipse at 0% 65%,transparent 0 33%,#7600ff00 36%,#e237ff70 38%,#ff80e9c9 39.1%,#fdf4ffbc 39.5%,#ff2e8a65 40%,transparent 44%),
+    radial-gradient(ellipse at 104% 31%,transparent 0 32%,#02deff00 35%,#15d8ff80 37%,#a6fff6d8 38%,#0be4de75 39.4%,#0a6dfc16 41%,transparent 44%),
+    linear-gradient(145deg,transparent 33%,#ff8dca55 33.5%,#ffc5eea0 33.7%,transparent 34%,transparent 66%,#7287ff48 66.3%,#8ef6ffb0 66.5%,transparent 66.8%),
+    linear-gradient(40deg,transparent 23%,#ffe27777 23.2%,#fff1a6aa 23.4%,transparent 23.6%,transparent 78%,#7dffba8c 78.2%,#baffb8a0 78.4%,transparent 78.7%),
+    repeating-linear-gradient(0deg,transparent 0 56px,#dda8ff12 57px 58px),
+    repeating-linear-gradient(90deg,transparent 0 56px,#dda8ff12 57px 58px);
+}
+/* Irregularly scattered stars: no repeating tile, no JS, no particle DOM. */
+#kichiguy-fog .fog-bank:nth-child(3){
+  inset:0;
+  opacity:.92;
+  background:
+    radial-gradient(circle at 9.15% 33.32%,#fff5ffef 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 4.17% 32.59%,#fff5ffef 0 0.80px,transparent 1.9px),
+    radial-gradient(circle at 53.60% 50.24%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 4.1px),
+    radial-gradient(circle at 39.35% 1.43%,#dcffff9c 0 0.65px,transparent 1.5px),
+    radial-gradient(circle at 66.25% 63.09%,#d3ffed75 0 0.65px,transparent 1.3px),
+    radial-gradient(circle at 69.86% 24.42%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.0px),
+    radial-gradient(circle at 89.52% 40.41%,#fff0b5c7 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 37.89% 77.20%,#fff5ffef 0 0.90px,transparent 2.2px),
+    radial-gradient(circle at 77.14% 89.69%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.7px),
+    radial-gradient(circle at 40.64% 37.51%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 4.0px),
+    radial-gradient(circle at 36.67% 22.30%,#fff5ffef 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 62.74% 10.51%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 4.4px),
+    radial-gradient(circle at 62.15% 2.40%,#dcffff75 0 0.55px,transparent 1.6px),
+    radial-gradient(circle at 93.61% 70.63%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
+    radial-gradient(circle at 39.78% 53.11%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
+    radial-gradient(circle at 30.62% 48.97%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
+    radial-gradient(circle at 56.77% 87.54%,#d3ffedef 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 30.62% 60.21%,#d3ffed9c 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 28.70% 8.29%,#fff5ffef 0 0.55px,transparent 1.7px),
+    radial-gradient(circle at 54.76% 65.10%,#d3ffedc7 0 0.90px,transparent 2.1px),
+    radial-gradient(circle at 62.57% 67.19%,#fff5ffef 0 0.90px,transparent 2.2px),
+    radial-gradient(circle at 92.36% 3.80%,#e8d4ffc7 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 33.87% 81.13%,#d3ffed9c 0 0.65px,transparent 1.9px),
+    radial-gradient(circle at 78.33% 75.37%,#e8d4ffef 0 0.65px,transparent 1.7px),
+    radial-gradient(circle at 99.00% 24.17%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.1px),
+    radial-gradient(circle at 15.77% 15.77%,#e8d4ff 0 2.10px,#b375ff70 2.60px,transparent 5.0px),
+    radial-gradient(circle at 88.28% 89.45%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 4.0px),
+    radial-gradient(circle at 86.55% 99.00%,#fff5ffef 0 0.90px,transparent 2.9px),
+    radial-gradient(circle at 96.81% 81.52%,#e8d4ff9c 0 0.55px,transparent 1.6px),
+    radial-gradient(circle at 14.52% 63.58%,#fff5ffef 0 0.90px,transparent 2.4px),
+    radial-gradient(circle at 73.65% 11.71%,#e8d4ff9c 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 5.60% 65.38%,#fff0b5c7 0 0.55px,transparent 1.2px),
+    radial-gradient(circle at 50.36% 47.90%,#fff0b5c7 0 0.65px,transparent 1.5px),
+    radial-gradient(circle at 8.34% 18.98%,#dcffffef 0 0.65px,transparent 1.7px),
+    radial-gradient(circle at 78.68% 62.80%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
+    radial-gradient(circle at 99.00% 74.82%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 3.0px),
+    radial-gradient(circle at 65.41% 83.04%,#d3ffed 0 1.40px,#36ffac70 1.90px,transparent 3.9px),
+    radial-gradient(circle at 96.20% 17.67%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.3px),
+    radial-gradient(circle at 13.72% 6.85%,#dcffff 0 2.10px,#23dbff70 2.60px,transparent 4.8px),
+    radial-gradient(circle at 93.71% 79.82%,#d3ffed9c 0 0.65px,transparent 1.3px),
+    radial-gradient(circle at 45.53% 55.89%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 6.4px),
+    radial-gradient(circle at 4.58% 67.45%,#fff0b5ef 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 99.00% 61.48%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 3.8px),
+    radial-gradient(circle at 26.48% 18.42%,#fff5ffef 0 0.55px,transparent 1.7px),
+    radial-gradient(circle at 9.10% 18.04%,#fff0b5c7 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 99.00% 73.05%,#e8d4ffef 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 62.83% 59.09%,#e8d4ff9c 0 0.90px,transparent 2.3px),
+    radial-gradient(circle at 7.27% 77.19%,#d3ffed9c 0 0.80px,transparent 2.3px),
+    radial-gradient(circle at 14.95% 4.35%,#fff0b59c 0 0.90px,transparent 2.1px),
+    radial-gradient(circle at 1.00% 10.93%,#e8d4ff75 0 0.90px,transparent 2.7px),
+    radial-gradient(circle at 95.22% 79.10%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 5.7px),
+    radial-gradient(circle at 80.97% 48.29%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 2.9px),
+    radial-gradient(circle at 9.65% 75.69%,#fff0b5ef 0 0.55px,transparent 1.1px),
+    radial-gradient(circle at 7.91% 23.33%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.7px),
+    radial-gradient(circle at 16.07% 66.20%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.9px),
+    radial-gradient(circle at 77.25% 21.88%,#e8d4ff 0 1.10px,#b375ff70 1.60px,transparent 3.4px),
+    radial-gradient(circle at 28.23% 83.25%,#d3ffedc7 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 60.63% 34.64%,#d3ffedef 0 0.65px,transparent 2.1px);
+}
+/* Dark field is concentrated behind the central reading area only. */
+#kichiguy-fog::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 43%,#090619ec 0%,#090619c9 23%,#0a061d7e 43%,#10091d22 70%,transparent 94%);
+}
+@keyframes kichi-rainbow-sweep{
+  from{transform:translate3d(-4vw,-3vh,0) rotate(-3deg)}
+  to{transform:translate3d(4vw,3vh,0) rotate(3deg)}
+}
+@media(max-width:700px){
+  #kichiguy-fog .fog-bank:nth-child(1){opacity:.91;animation-duration:32s}
+  #kichiguy-fog .fog-bank:nth-child(2){opacity:.74}
+  #kichiguy-fog .fog-bank:nth-child(3){opacity:.85}
+  #kichiguy-fog::after{
+    background:radial-gradient(ellipse at 50% 43%,#090619e5 0%,#090619c2 23%,#0a061d79 43%,#10091d20 72%,transparent 98%);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #kichiguy-fog .fog-bank{animation:none!important}
+}
 </style><style>
 .profile-birthday{display:inline-block;margin:5px 0 18px!important;padding:6px 13px;border:1px solid #e967b655;border-radius:999px;color:#f1a9d7!important;font-size:.85rem;letter-spacing:.08em;background:#f86ba10d}
 .mel-error-overlay[hidden],.mel-secret-overlay[hidden]{display:none!important}
