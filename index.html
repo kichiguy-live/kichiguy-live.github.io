@@ -161,141 +161,6 @@ body>.modalbg{position:fixed!important;inset:0!important;z-index:3000!important}
 @media(max-width:700px){#kichiguy-fog{opacity:.57}#kichiguy-fog .fog-bank{filter:blur(30px)}}
 @media(prefers-reduced-motion:reduce){#kichiguy-fog .fog-bank{animation:none;will-change:auto}}
 
-/* KiCHiGUY LIVE — RAINBOW OVERDRIVE V3 / background only */
-#kichiguy-fog{
-  opacity:1;
-  background:
-    radial-gradient(ellipse at 0% 10%,#ff39aa 0%,#b40c86 14%,#531071 29%,transparent 52%),
-    radial-gradient(ellipse at 100% 8%,#5b72ff 0%,#5021ce 17%,transparent 43%),
-    radial-gradient(ellipse at 100% 54%,#17e6d6 0%,#007bcc 17%,#122b95 32%,transparent 55%),
-    radial-gradient(ellipse at 0% 70%,#ff429d 0%,#9c13e8 17%,#451395 35%,transparent 57%),
-    radial-gradient(ellipse at 92% 100%,#ffb22c 0%,#e24e70 12%,#471fa8 32%,transparent 50%),
-    radial-gradient(ellipse at 20% 106%,#27c9a5 0%,#163faa 28%,transparent 48%),
-    #100926;
-}
-#kichiguy-fog .fog-bank{
-  position:absolute;
-  inset:-12vh -14vw;
-  width:auto;
-  height:auto;
-  border-radius:0;
-  filter:none;
-  will-change:auto;
-  pointer-events:none;
-  animation:none;
-}
-/* Intense, broad, chromatic light beams. */
-#kichiguy-fog .fog-bank:nth-child(1){
-  inset:-18vh -22vw;
-  opacity:.96;
-  background:
-    linear-gradient(130deg,transparent 7%,#ff005d00 8%,#fc066fa6 10%,#ff55b5 11.7%,#ffe2f8 12.25%,#ff36c5 12.9%,#b912f780 15%,transparent 18%),
-    linear-gradient(130deg,transparent 20%,#b000ff00 21%,#9229ffa0 23%,#c663ff 24.2%,#ffd4ff 24.7%,#8e2dffae 25.5%,transparent 29%),
-    linear-gradient(130deg,transparent 62%,#007dff00 63%,#157cff8c 66%,#4eecff 67.6%,#ddffff 68.15%,#0bf9d9 68.8%,#04bca369 71%,transparent 75%),
-    linear-gradient(130deg,transparent 78%,#13edac00 79%,#64ff9f80 80.8%,#afff84 81.7%,#fff4a6 82.3%,#ffb027bf 83.1%,#ff6c8f6c 85.4%,transparent 89%),
-    linear-gradient(34deg,transparent 16%,#ff5b0000 17%,#ff8a2075 18.4%,#ffe3a6 19.2%,#ff3aaf9b 20%,transparent 22.8%);
-  animation:kichi-rainbow-sweep 25s ease-in-out infinite alternate;
-}
-/* Sweeping aurora arcs, intersecting energy lines and a subtle circuit grid. */
-#kichiguy-fog .fog-bank:nth-child(2){
-  inset:-18vh -18vw;
-  opacity:.85;
-  background:
-    radial-gradient(ellipse at 0% 65%,transparent 0 33%,#7600ff00 36%,#e237ff70 38%,#ff80e9c9 39.1%,#fdf4ffbc 39.5%,#ff2e8a65 40%,transparent 44%),
-    radial-gradient(ellipse at 104% 31%,transparent 0 32%,#02deff00 35%,#15d8ff80 37%,#a6fff6d8 38%,#0be4de75 39.4%,#0a6dfc16 41%,transparent 44%),
-    linear-gradient(145deg,transparent 33%,#ff8dca55 33.5%,#ffc5eea0 33.7%,transparent 34%,transparent 66%,#7287ff48 66.3%,#8ef6ffb0 66.5%,transparent 66.8%),
-    linear-gradient(40deg,transparent 23%,#ffe27777 23.2%,#fff1a6aa 23.4%,transparent 23.6%,transparent 78%,#7dffba8c 78.2%,#baffb8a0 78.4%,transparent 78.7%),
-    repeating-linear-gradient(0deg,transparent 0 56px,#dda8ff12 57px 58px),
-    repeating-linear-gradient(90deg,transparent 0 56px,#dda8ff12 57px 58px);
-}
-/* Irregularly scattered stars: no repeating tile, no JS, no particle DOM. */
-#kichiguy-fog .fog-bank:nth-child(3){
-  inset:0;
-  opacity:.92;
-  background:
-    radial-gradient(circle at 9.15% 33.32%,#fff5ffef 0 0.80px,transparent 1.6px),
-    radial-gradient(circle at 4.17% 32.59%,#fff5ffef 0 0.80px,transparent 1.9px),
-    radial-gradient(circle at 53.60% 50.24%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 4.1px),
-    radial-gradient(circle at 39.35% 1.43%,#dcffff9c 0 0.65px,transparent 1.5px),
-    radial-gradient(circle at 66.25% 63.09%,#d3ffed75 0 0.65px,transparent 1.3px),
-    radial-gradient(circle at 69.86% 24.42%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.0px),
-    radial-gradient(circle at 89.52% 40.41%,#fff0b5c7 0 0.55px,transparent 1.5px),
-    radial-gradient(circle at 37.89% 77.20%,#fff5ffef 0 0.90px,transparent 2.2px),
-    radial-gradient(circle at 77.14% 89.69%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.7px),
-    radial-gradient(circle at 40.64% 37.51%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 4.0px),
-    radial-gradient(circle at 36.67% 22.30%,#fff5ffef 0 0.65px,transparent 1.4px),
-    radial-gradient(circle at 62.74% 10.51%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 4.4px),
-    radial-gradient(circle at 62.15% 2.40%,#dcffff75 0 0.55px,transparent 1.6px),
-    radial-gradient(circle at 93.61% 70.63%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
-    radial-gradient(circle at 39.78% 53.11%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
-    radial-gradient(circle at 30.62% 48.97%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
-    radial-gradient(circle at 56.77% 87.54%,#d3ffedef 0 0.65px,transparent 1.4px),
-    radial-gradient(circle at 30.62% 60.21%,#d3ffed9c 0 0.80px,transparent 1.6px),
-    radial-gradient(circle at 28.70% 8.29%,#fff5ffef 0 0.55px,transparent 1.7px),
-    radial-gradient(circle at 54.76% 65.10%,#d3ffedc7 0 0.90px,transparent 2.1px),
-    radial-gradient(circle at 62.57% 67.19%,#fff5ffef 0 0.90px,transparent 2.2px),
-    radial-gradient(circle at 92.36% 3.80%,#e8d4ffc7 0 0.80px,transparent 1.6px),
-    radial-gradient(circle at 33.87% 81.13%,#d3ffed9c 0 0.65px,transparent 1.9px),
-    radial-gradient(circle at 78.33% 75.37%,#e8d4ffef 0 0.65px,transparent 1.7px),
-    radial-gradient(circle at 99.00% 24.17%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.1px),
-    radial-gradient(circle at 15.77% 15.77%,#e8d4ff 0 2.10px,#b375ff70 2.60px,transparent 5.0px),
-    radial-gradient(circle at 88.28% 89.45%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 4.0px),
-    radial-gradient(circle at 86.55% 99.00%,#fff5ffef 0 0.90px,transparent 2.9px),
-    radial-gradient(circle at 96.81% 81.52%,#e8d4ff9c 0 0.55px,transparent 1.6px),
-    radial-gradient(circle at 14.52% 63.58%,#fff5ffef 0 0.90px,transparent 2.4px),
-    radial-gradient(circle at 73.65% 11.71%,#e8d4ff9c 0 0.55px,transparent 1.5px),
-    radial-gradient(circle at 5.60% 65.38%,#fff0b5c7 0 0.55px,transparent 1.2px),
-    radial-gradient(circle at 50.36% 47.90%,#fff0b5c7 0 0.65px,transparent 1.5px),
-    radial-gradient(circle at 8.34% 18.98%,#dcffffef 0 0.65px,transparent 1.7px),
-    radial-gradient(circle at 78.68% 62.80%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
-    radial-gradient(circle at 99.00% 74.82%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 3.0px),
-    radial-gradient(circle at 65.41% 83.04%,#d3ffed 0 1.40px,#36ffac70 1.90px,transparent 3.9px),
-    radial-gradient(circle at 96.20% 17.67%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.3px),
-    radial-gradient(circle at 13.72% 6.85%,#dcffff 0 2.10px,#23dbff70 2.60px,transparent 4.8px),
-    radial-gradient(circle at 93.71% 79.82%,#d3ffed9c 0 0.65px,transparent 1.3px),
-    radial-gradient(circle at 45.53% 55.89%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 6.4px),
-    radial-gradient(circle at 4.58% 67.45%,#fff0b5ef 0 0.55px,transparent 1.5px),
-    radial-gradient(circle at 99.00% 61.48%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 3.8px),
-    radial-gradient(circle at 26.48% 18.42%,#fff5ffef 0 0.55px,transparent 1.7px),
-    radial-gradient(circle at 9.10% 18.04%,#fff0b5c7 0 0.65px,transparent 1.4px),
-    radial-gradient(circle at 99.00% 73.05%,#e8d4ffef 0 0.55px,transparent 1.5px),
-    radial-gradient(circle at 62.83% 59.09%,#e8d4ff9c 0 0.90px,transparent 2.3px),
-    radial-gradient(circle at 7.27% 77.19%,#d3ffed9c 0 0.80px,transparent 2.3px),
-    radial-gradient(circle at 14.95% 4.35%,#fff0b59c 0 0.90px,transparent 2.1px),
-    radial-gradient(circle at 1.00% 10.93%,#e8d4ff75 0 0.90px,transparent 2.7px),
-    radial-gradient(circle at 95.22% 79.10%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 5.7px),
-    radial-gradient(circle at 80.97% 48.29%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 2.9px),
-    radial-gradient(circle at 9.65% 75.69%,#fff0b5ef 0 0.55px,transparent 1.1px),
-    radial-gradient(circle at 7.91% 23.33%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.7px),
-    radial-gradient(circle at 16.07% 66.20%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.9px),
-    radial-gradient(circle at 77.25% 21.88%,#e8d4ff 0 1.10px,#b375ff70 1.60px,transparent 3.4px),
-    radial-gradient(circle at 28.23% 83.25%,#d3ffedc7 0 0.65px,transparent 1.4px),
-    radial-gradient(circle at 60.63% 34.64%,#d3ffedef 0 0.65px,transparent 2.1px);
-}
-/* Dark field is concentrated behind the central reading area only. */
-#kichiguy-fog::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  background:
-    radial-gradient(ellipse at 50% 43%,#090619ec 0%,#090619c9 23%,#0a061d7e 43%,#10091d22 70%,transparent 94%);
-}
-@keyframes kichi-rainbow-sweep{
-  from{transform:translate3d(-4vw,-3vh,0) rotate(-3deg)}
-  to{transform:translate3d(4vw,3vh,0) rotate(3deg)}
-}
-@media(max-width:700px){
-  #kichiguy-fog .fog-bank:nth-child(1){opacity:.91;animation-duration:32s}
-  #kichiguy-fog .fog-bank:nth-child(2){opacity:.74}
-  #kichiguy-fog .fog-bank:nth-child(3){opacity:.85}
-  #kichiguy-fog::after{
-    background:radial-gradient(ellipse at 50% 43%,#090619e5 0%,#090619c2 23%,#0a061d79 43%,#10091d20 72%,transparent 98%);
-  }
-}
-@media(prefers-reduced-motion:reduce){
-  #kichiguy-fog .fog-bank{animation:none!important}
-}
 </style><style>
 .profile-birthday{display:inline-block;margin:5px 0 18px!important;padding:6px 13px;border:1px solid #e967b655;border-radius:999px;color:#f1a9d7!important;font-size:.85rem;letter-spacing:.08em;background:#f86ba10d}
 .mel-error-overlay[hidden],.mel-secret-overlay[hidden]{display:none!important}
@@ -635,14 +500,15 @@ body.ph76-earthquake #collection{transform-origin:50% 45%;animation:primitive-qu
 .mel404-readback-dialog{width:min(390px,100%);background:#190915;border:1px solid #e23a58;box-shadow:0 0 34px #b900384d,0 0 0 1px #500c26 inset;color:#ffe7ed;text-align:center;padding:28px 22px;border-radius:12px}
 .mel404-readback-symbol{color:#ff3558;font-size:38px;margin-bottom:5px}.mel404-readback-dialog strong{display:block;color:#ff4868;font-size:23px;letter-spacing:.18em}.mel404-readback-dialog p{line-height:1.8;margin:18px 0 24px}.mel404-readback-dialog button{background:#410f23;color:#fff;border:1px solid #e23a58;border-radius:7px;padding:11px 35px;font-weight:bold}
 @keyframes mel404ReadbackIn{from{opacity:0}to{opacity:1}}
-</style></head><body><div aria-hidden="true" id="kichiguy-fog"><span class="fog-bank"></span><span class="fog-bank"></span><span class="fog-bank"></span></div><div class="top"></div><header class="brand-header"><div class="brand-kicker"><span class="led"></span> OFFICIAL WEBSITE <span class="brand-star">✦ ✦ ✦</span></div><div class="brand-word glitch" data-text="KiCHiGUY">KiCHi<span>GUY</span></div><div class="brand-bottom"><span>🎰 SLOT COLLECTION</span><span>✦</span><span>📡 LIVE STREAMING</span></div><div aria-hidden="true" class="pixels">▟ ░ ▞ ░ ▟ ░ ▞ ░ ▟</div></header><nav><div class="navin" id="nav"></div></nav><main class="wrap">
+</style><link rel="stylesheet" href="css/overdrive-v16.css">
+</head><body><div aria-hidden="true" id="kichiguy-fog"><span class="fog-bank"></span><span class="fog-bank"></span><span class="fog-bank"></span></div><div class="top"></div><header class="brand-header"><div class="brand-kicker"><span class="led"></span> OFFICIAL WEBSITE <span class="brand-star">✦ ✦ ✦</span></div><div class="brand-word glitch" data-text="KiCHiGUY">KiCHi<span>GUY</span></div><div class="brand-bottom"><span>🎰 SLOT COLLECTION</span><span>✦</span><span>📡 LIVE STREAMING</span></div><div aria-hidden="true" class="pixels">▟ ░ ▞ ░ ▟ ░ ▞ ░ ▟</div></header><nav><div class="navin" id="nav"></div></nav><main class="wrap">
 <section class="page" id="mission"><div class="section-head"><div class="eyebrow">COLLECTION</div><h2>SEG MISSION</h2><p>セグ抽選でさまざまな演出を発見し、ミッションを達成しよう！</p><p>一度見た演出はコレクションに記録されます。すべての演出を見つけてコンプリートを目指そう！</p></div><div id="missionSegDock" class="mission-seg-dock"><p>LUCKY DRAW — BIG SCREEN</p></div><div class="mission-summary" id="missionSummary"></div><div class="mission-grid" id="missionGrid"></div><div class="save-panel" id="savePanel"><div class="save-panel-heading"><span class="save-icon">▣</span><div><h3>SAVE DATA</h3><p>進行状況は自動保存されています。バックアップを作成すれば、機種変更時にも記録を引き継げます。</p></div></div><div class="save-actions"><button type="button" id="saveExport">セーブデータを書き出す</button><button type="button" id="saveImport">セーブデータを読み込む</button>
 <button id="saveReset" class="save-reset-btn" type="button">SEG MISSIONをリセット</button><input type="file" id="saveFile" accept=".json,application/json" hidden></div><p class="save-note" id="saveMessage" aria-live="polite">※読み込み時は現在のセーブデータが上書きされます。ファイルは自分で保管してください。</p></div></section>
 
 <section class="page active" id="home"><div aria-label="KiCHiGUY LIVE メルの公式バナー" class="official-home-banner"><img alt="KiCHiGUY LIVE メル 公式バナー" fetchpriority="high" src="images/ui/9077ec0f4d476417.webp"/></div><div class="hero"><div class="eyebrow">WELCOME TO THE KiCHiGUY WORLD <span class="spark">✦</span></div><h1 class="hero-title">KiCHi<span>GUY</span><span class="hero-cursor">_</span></h1><p class="sub hero-sub">パチスロ実機コレクションとライブ配信の公式サイト。</p><div class="hero-line"><span>◆ COLLECTION DATABASE</span><span>◆ STREAMING HUB</span><span>◆ EST. KiCHiGUY</span></div></div><div class="cards"><button class="tile" data-go="collection"><div class="tile-top"><span class="pixel-icon">▣</span><span class="tile-num">01 / DATABASE</span></div><b>SLOT<br/>COLLECTION</b><p>歴代の導入機種の一覧をチェック</p><span class="tile-arrow">EXPLORE ↗</span><span aria-hidden="true" class="mel-right-sprite" data-mel-index="0"><img alt="" src="images/ui/611b5550a932b525.webp"/></span></button><button class="tile" data-go="mission"><div class="tile-top"><span class="pixel-icon">▤</span><span class="tile-num">02 / MISSION</span></div><b>SEG<br/>MISSION</b><p>セグ演出を発見してミッションに挑戦</p><span class="tile-arrow">PLAY ↗</span><span aria-hidden="true" class="mel-right-sprite" data-mel-index="1"><img alt="" src="images/ui/611b5550a932b525.webp"/></span></button><button class="tile" data-go="live"><div class="tile-top"><span class="pixel-icon">▶</span><span class="tile-num">03 / STREAM</span></div><b>LIVE<br/>STREAMING</b><p>YouTube・ツイキャスで配信中</p><span class="tile-arrow">WATCH ↗</span><span aria-hidden="true" class="mel-right-sprite" data-mel-index="2"><img alt="" src="images/ui/cab27b53c96fa592.webp"/></span></button><button class="tile" data-go="mel"><div class="tile-top"><span class="pixel-icon">♥</span><span class="tile-num">04 / PROFILES</span></div><b>ABOUT<br/>US</b><p>ｷﾁとメルをご紹介</p><span class="tile-arrow">ABOUT US ↗</span><span aria-hidden="true" class="mel-right-sprite" data-mel-index="3"><img alt="" src="images/ui/759da4665b60e1d3.webp"/></span></button><button class="tile kichi-home-secret" hidden data-go="phantom"><div class="tile-top"><span class="pixel-icon">✦</span><span class="tile-num">05 / SECRET</span></div><b>PHANTOM<br/>COLLECTION</b><p>発見した幻の機種を確認</p><span class="tile-arrow">DISCOVER ↗</span><span aria-hidden="true" class="mel-right-sprite" data-mel-index="4"><img alt="" src="images/ui/611b5550a932b525.webp"/></span></button></div><div class="ticker"><div class="ticker-track">★ KiCHiGUY ★ SLOT COLLECTION ★ LIVE STREAMING <span class="ticker-cipher">◇ レムノイド・パラメトリカ</span> ★ KiCHiGUY ★ SLOT COLLECTION ★ LIVE STREAMING <span class="ticker-cipher">◇ レムノイド・パラメトリカ</span> </div></div></section>
 <section class="page" id="collection"><div class="eyebrow">COLLECTION</div><h1 class="heading">SLOT COLLECTION</h1><p class="sub">導入年ごとに、これまで導入してきた機種を一覧表示。機種名をタップすると筐体画像やスペック情報が確認できます。</p><div class="stats" id="slotStats"></div><div class="toolbar"><input id="search" placeholder="機種名・メーカーで検索"/><select id="statusFilter"><option value="all">すべて</option><option value="current">現在所持</option><option value="past">過去所持</option><option value="veil-blank"></option></select><select id="yearFilter"><option value="">すべての導入年</option></select><select id="makerFilter"><option value="">すべてのメーカー</option></select></div><div class="grid" id="slotGrid"></div></section>
-<section class="page" id="phantom"><div class="eyebrow">SECRET DATABASE / DISCOVERED MACHINES</div><h1 class="heading">PHANTOM COLLECTION</h1><p class="sub phantom-lead">存在しないはずのパチスロたち。発見した機種だけが、ここに記録される。<span class="phantom-lead-extra">このサイトのどこかに、まだ見ぬ機種へと繋がる秘密が隠されている。特定の操作や何気ない行動が、発見のきっかけになるかもしれない……。</span></p><div id="phantomStats" class="stats"></div><div id="phantomGrid" class="grid phantom-grid"></div><p class="phantom-note">※ このコレクションの機種・メーカー・スペックはすべてフィクションです。発見記録はこのブラウザに保存されます。</p></section><section class="page" id="live"><div class="eyebrow">ON AIR / ARCHIVE</div><h1 class="heading">LIVE STREAMING</h1><p class="sub">最新の配信と、これまでの配信アーカイブはこちら。</p><div class="panel"><h2>📡 STREAM CHANNELS</h2><p class="sub" id="liveText"></p><div class="links"><a class="link" id="liveYoutube" rel="noopener noreferrer" target="_blank">▶ YouTube</a><a class="link" id="liveTwit" rel="noopener noreferrer" target="_blank">🎙 ツイキャス</a></div></div><div class="panel"><h2>✦ SOCIAL</h2><p class="sub">Xでは配信や家スロに関することを気ままに投稿しています。お気軽にフォローしてください！お待ちしております！</p><div class="links"><a class="link" id="linkX" rel="noopener noreferrer" target="_blank">𝕏 X</a></div></div><div class="panel"><h2>▣ STREAM ARCHIVES</h2><p class="sub">過去の配信は各サービスの一覧から見られます。</p><div class="links"><a class="link" href="https://www.youtube.com/@kichi_f42/streams" rel="noopener noreferrer" target="_blank">▶ YouTube 配信アーカイブ ↗</a><a class="link" href="https://twitcasting.tv/kichi_f42/show/" rel="noopener noreferrer" target="_blank">🎙 ツイキャス 録画一覧 ↗</a></div></div></section>
-<section class="page" id="mel"><div class="eyebrow">KiCHiGUY / PROFILES</div><h1 class="heading">ABOUT US <span class="mel-heart">♥</span></h1><section aria-label="ｷﾁの紹介" class="kichi-profile panel"><div class="eyebrow">KiCHiGUY / PROFILE</div><h2>ｷﾁ <span class="kichi-roman">/ kichi</span></h2><p class="profile-birthday">✦ BIRTHDAY / 6月2日</p><p>5号機AT全盛期に誕生した、生粋のパチスロ好き。</p><p>5号機中期からスマスロまで、幅広い実機を収集しながら、YouTube・ツイキャスで不定期に家スロ配信中。</p><p>ショート動画の投稿や、家スロ大会「#全壱死闘」シリーズの主催もしています。</p><p>初見さんも大歓迎！ 気軽に絡んでもらえると嬉しいです。</p><p>※なお、このサイトの管理人ではあるものの、サイトの全貌については本人もあまり把握していない。</p></section><div class="mel-section-title"><span class="eyebrow">KiCHiGUY LIVE / CHARACTER</span><h2>MEL / メル ♡</h2></div><div class="mel-layout"><div class="mel-portrait"><img alt="OFFICIAL LOOKのメル" loading="lazy" src="images/ui/b0aa563ad8376d8a.webp"/><span class="mel-stamp">MEL ♡</span></div><div class="panel mel-profile"><div class="eyebrow">KiCHiGUY LIVE / CHARACTER</div><h2>メル <span class="mel-heart">♥</span></h2><p class="profile-birthday">✦ BIRTHDAY / 8月26日</p><p class="mel-tag">KiCHiGUY LIVEの看板娘。</p><p>黒髪に鮮やかなピンクのメッシュが特徴の、ちょっぴり生意気な女の子。</p><p>いたずら好きで、からかい上手。口は悪いけれど、表情豊かで好奇心旺盛。</p><p>かわいい顔して、言いたいことは遠慮なく言っちゃう小悪魔系キャラクター。</p><p>※このサイトの制作をほぼ一手に引き受けた、影の立役者。実質的な制作者は僕なのである。えっへん♡</p><p class="mel-end">KiCHiGUY LIVEに、かわいさとちょっぴりの騒がしさをお届けします♡</p><div class="mel-sign">✦ MEL / OFFICIAL CHARACTER ✦</div></div></div><section class="pixel-play"><div class="eyebrow">PIXEL MEL / REACTION ROOM</div><h2>ドットメルのリアクション部屋 <span class="mel-heart">♥</span></h2><p>ドットメルをタップしてみて！ 表情がどんどん変わるよ。</p><button aria-label="ドットメルの表情を変える" class="pixel-mel-button" id="pixelMelButton" type="button"><img alt="ドットメル" id="pixelMelImage" src="images/ui/611b5550a932b525.webp"/><span id="pixelMelCaption">びっくり</span></button><div class="pixel-mel-actions"><button id="pixelRandom" type="button">ランダムに登場 ✦</button><span id="pixelCount">1 / 18</span></div><div aria-label="ドットメルの表情一覧" class="pixel-mel-thumbs" id="pixelMelThumbs"></div></section><div class="mel-gallery"><div class="mel-gallery-item"><img alt="笑顔のメル" loading="lazy" src="images/ui/e60ff0b4afa81cdb.webp"/><span>OFFICIAL LOOK</span></div><div class="mel-gallery-item"><img alt="指差しポーズのメル" loading="lazy" src="images/ui/5fda70db384d0ff7.webp"/><span>DON'T MISS IT!</span></div></div></section>
+<section class="page" id="phantom"><div class="eyebrow">SECRET DATABASE / DISCOVERED MACHINES</div><h1 class="heading">PHANTOM COLLECTION</h1><p class="sub phantom-lead">存在しないはずのパチスロたち。発見した機種だけが、ここに記録される。<span class="phantom-lead-extra">このサイトのどこかに、まだ見ぬ機種へと繋がる秘密が隠されている。特定の操作や何気ない行動が、発見のきっかけになるかもしれない……。</span></p><div id="phantomStats" class="stats"></div><div id="phantomGrid" class="grid phantom-grid"></div><p class="phantom-note">※ このコレクションの機種・メーカー・スペックはすべてフィクションです。発見記録はこのブラウザに保存されます。</p></section><section class="page" id="live"><div class="eyebrow">ON AIR / ARCHIVE</div><h1 class="heading">LIVE STREAMING</h1><p class="sub">最新の配信と、これまでの配信アーカイブはこちら。</p><div class="panel"><h2>📡 STREAM CHANNELS</h2><p class="sub" id="liveText"></p><div class="links"><a class="link" id="liveYoutube" rel="noopener noreferrer" target="_blank">▶ YouTube</a><a class="link" id="liveTwit" rel="noopener noreferrer" target="_blank">🎙 ツイキャス</a></div></div><div class="panel"><h2>✦ SOCIAL</h2><p class="sub">公式𝕏では配信や企画、サイトに関するお知らせを発信しています。お気軽にフォローしてください！</p><div class="links"><a class="link" id="linkX" href="https://x.com/KiCHiGUY_LIVE" rel="noopener noreferrer" target="_blank">𝕏 公式アカウント</a></div></div><div class="panel"><h2>▣ STREAM ARCHIVES</h2><p class="sub">過去の配信は各サービスの一覧から見られます。</p><div class="links"><a class="link" href="https://www.youtube.com/@kichi_f42/streams" rel="noopener noreferrer" target="_blank">▶ YouTube 配信アーカイブ ↗</a><a class="link" href="https://twitcasting.tv/kichi_f42/show/" rel="noopener noreferrer" target="_blank">🎙 ツイキャス 録画一覧 ↗</a></div></div></section>
+<section class="page" id="mel"><div class="eyebrow">KiCHiGUY / PROFILES</div><h1 class="heading">ABOUT US <span class="mel-heart">♥</span></h1><section aria-label="ｷﾁの紹介" class="kichi-profile panel"><div class="eyebrow">KiCHiGUY / PROFILE</div><h2>ｷﾁ <span class="kichi-roman">/ kichi</span></h2><p class="profile-birthday">✦ BIRTHDAY / 6月2日</p><p>5号機AT全盛期に誕生した、生粋のパチスロ好き。</p><p>5号機中期からスマスロまで、幅広い実機を収集しながら、YouTube・ツイキャスで不定期に家スロ配信中。</p><p>ショート動画の投稿や、家スロ大会「#全壱死闘」シリーズの主催もしています。</p><p>初見さんも大歓迎！ 気軽に絡んでもらえると嬉しいです。</p><p>※なお、このサイトの管理人ではあるものの、サイトの全貌については本人もあまり把握していない。</p><div class="links" style="grid-template-columns:1fr"><a class="link" href="https://x.com/kichi_F42" rel="noopener noreferrer" target="_blank">𝕏 個人アカウント @kichi_F42 ↗</a></div></section><div class="mel-section-title"><span class="eyebrow">KiCHiGUY LIVE / CHARACTER</span><h2>MEL / メル ♡</h2></div><div class="mel-layout"><div class="mel-portrait"><img alt="OFFICIAL LOOKのメル" loading="lazy" src="images/ui/b0aa563ad8376d8a.webp"/><span class="mel-stamp">MEL ♡</span></div><div class="panel mel-profile"><div class="eyebrow">KiCHiGUY LIVE / CHARACTER</div><h2>メル <span class="mel-heart">♥</span></h2><p class="profile-birthday">✦ BIRTHDAY / 8月26日</p><p class="mel-tag">KiCHiGUY LIVEの看板娘。</p><p>黒髪に鮮やかなピンクのメッシュが特徴の、ちょっぴり生意気な女の子。</p><p>いたずら好きで、からかい上手。口は悪いけれど、表情豊かで好奇心旺盛。</p><p>かわいい顔して、言いたいことは遠慮なく言っちゃう小悪魔系キャラクター。</p><p>※このサイトの制作をほぼ一手に引き受けた、影の立役者。実質的な制作者は僕なのである。えっへん♡</p><p class="mel-end">KiCHiGUY LIVEに、かわいさとちょっぴりの騒がしさをお届けします♡</p><div class="mel-sign">✦ MEL / OFFICIAL CHARACTER ✦</div></div></div><section class="pixel-play"><div class="eyebrow">PIXEL MEL / REACTION ROOM</div><h2>ドットメルのリアクション部屋 <span class="mel-heart">♥</span></h2><p>ドットメルをタップしてみて！ 表情がどんどん変わるよ。</p><button aria-label="ドットメルの表情を変える" class="pixel-mel-button" id="pixelMelButton" type="button"><img alt="ドットメル" id="pixelMelImage" src="images/ui/611b5550a932b525.webp"/><span id="pixelMelCaption">びっくり</span></button><div class="pixel-mel-actions"><button id="pixelRandom" type="button">ランダムに登場 ✦</button><span id="pixelCount">1 / 18</span></div><div aria-label="ドットメルの表情一覧" class="pixel-mel-thumbs" id="pixelMelThumbs"></div></section><div class="mel-gallery"><div class="mel-gallery-item"><img alt="笑顔のメル" loading="lazy" src="images/ui/e60ff0b4afa81cdb.webp"/><span>OFFICIAL LOOK</span></div><div class="mel-gallery-item"><img alt="指差しポーズのメル" loading="lazy" src="images/ui/5fda70db384d0ff7.webp"/><span>DON'T MISS IT!</span></div></div></section>
 <div id="kichi-contact-entry"><button type="button" id="kichi-contact-open">✉　CONTACT　<span>›</span></button></div>
 <dialog id="kichi-contact-dialog" aria-labelledby="kichi-contact-title"><button type="button" id="kichi-contact-close" aria-label="閉じる">×</button><h2 id="kichi-contact-title">CONTACT</h2><p>KiCHiGUY LIVE お問い合わせ</p><form id="kichi-contact-form" class="form"><input type="hidden" name="access_key" value="63997480-3f76-47c9-812e-d54c719ede9f"><input type="hidden" name="subject" value="KiCHiGUY LIVE お問い合わせ"><input type="checkbox" name="botcheck" hidden style="display:none"><label>お名前・ハンドルネーム（必須）<input name="name" required maxlength="100" autocomplete="name"></label><label>メールアドレス（必須）<input name="email" type="email" required autocomplete="email"></label><label>お問い合わせ内容（必須）<textarea name="message" required maxlength="5000" rows="5"></textarea></label><p class="contact-privacy">入力された情報はお問い合わせへの対応に使用します。送信には外部サービス Web3Forms を利用します。<a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">プライバシーポリシー</a></p><label class="contact-consent"><input type="checkbox" required> 個人情報の取り扱いに同意する</label><button class="btn" type="submit">送信する</button><p id="kichi-contact-status" role="status" aria-live="polite"></p></form></dialog>
 <style>#kichi-contact-entry{text-align:center;margin:22px auto 0}#kichi-contact-open{padding:10px 24px;background:linear-gradient(90deg,#23102f,#35123a);color:#f5b8e9;border:1px solid #a84e9a;border-radius:8px;letter-spacing:.19em;font-weight:700;min-height:44px;box-shadow:0 0 13px #ff43a92b}#kichi-contact-open span{color:#6ce5df}#kichi-contact-dialog{width:min(520px,calc(100% - 32px));max-height:85dvh;overflow:auto;background:#21122e;color:#f5e5f6;border:1px solid #b254aa;border-radius:16px;padding:22px;box-shadow:0 0 45px #e33eac44}#kichi-contact-dialog::backdrop{background:#090411dd}#kichi-contact-dialog h2{color:#f5b8e9;letter-spacing:.15em;margin:0}#kichi-contact-close{float:right;background:#42224c;color:white;border:1px solid #9b64a7;border-radius:8px;padding:6px 12px}#kichi-contact-dialog .contact-consent{display:flex;align-items:center;gap:8px}#kichi-contact-dialog .contact-privacy{font-size:12px;line-height:1.7;margin:0}#kichi-contact-dialog a{text-decoration:underline;color:#8ff8ef}#kichi-contact-status{margin:0;line-height:1.6}#kichi-contact-dialog input,#kichi-contact-dialog textarea,#kichi-contact-dialog select{font-size:16px;width:100%}#kichi-contact-dialog input[type=checkbox]{width:auto}</style>
@@ -779,4 +645,5 @@ body.kichi-mission-mode #secretSeg.seg-mega{position:fixed!important;top:50%!imp
 <script id="kichi-konami-command" src="js/konami.js"></script>
 
 <script defer src="news-widget.js?v=20261216schedule"></script>
+<script defer src="js/meteor-v16.js"></script>
 </body></html>

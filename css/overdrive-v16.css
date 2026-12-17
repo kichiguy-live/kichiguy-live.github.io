@@ -1,0 +1,331 @@
+/* KiCHiGUY LIVE — RAINBOW OVERDRIVE V16 / production background */
+#kichiguy-fog{
+  opacity:1;
+  background:
+    radial-gradient(ellipse at 0% 10%,#ff39aa 0%,#b40c86 14%,#531071 29%,transparent 52%),
+    radial-gradient(ellipse at 100% 8%,#5b72ff 0%,#5021ce 17%,transparent 43%),
+    radial-gradient(ellipse at 100% 54%,#17e6d6 0%,#007bcc 17%,#122b95 32%,transparent 55%),
+    radial-gradient(ellipse at 0% 70%,#ff429d 0%,#9c13e8 17%,#451395 35%,transparent 57%),
+    radial-gradient(ellipse at 92% 100%,#ffb22c 0%,#e24e70 12%,#471fa8 32%,transparent 50%),
+    radial-gradient(ellipse at 20% 106%,#27c9a5 0%,#163faa 28%,transparent 48%),
+    #100926;
+}
+#kichiguy-fog .fog-bank{
+  position:absolute;
+  inset:-12vh -14vw;
+  width:auto;
+  height:auto;
+  border-radius:0;
+  filter:none;
+  will-change:auto;
+  pointer-events:none;
+  animation:none;
+}
+/* Intense, broad, chromatic light beams. */
+#kichiguy-fog .fog-bank:nth-child(1){
+  inset:-18vh -22vw;
+  opacity:.96;
+  background:
+    linear-gradient(130deg,transparent 7%,#ff005d00 8%,#fc066fa6 10%,#ff55b5 11.7%,#ffe2f8 12.25%,#ff36c5 12.9%,#b912f780 15%,transparent 18%),
+    linear-gradient(130deg,transparent 20%,#b000ff00 21%,#9229ffa0 23%,#c663ff 24.2%,#ffd4ff 24.7%,#8e2dffae 25.5%,transparent 29%),
+    linear-gradient(130deg,transparent 62%,#007dff00 63%,#157cff8c 66%,#4eecff 67.6%,#ddffff 68.15%,#0bf9d9 68.8%,#04bca369 71%,transparent 75%),
+    linear-gradient(130deg,transparent 78%,#13edac00 79%,#64ff9f80 80.8%,#afff84 81.7%,#fff4a6 82.3%,#ffb027bf 83.1%,#ff6c8f6c 85.4%,transparent 89%),
+    linear-gradient(34deg,transparent 16%,#ff5b0000 17%,#ff8a2075 18.4%,#ffe3a6 19.2%,#ff3aaf9b 20%,transparent 22.8%);
+  animation:kichi-rainbow-sweep 25s ease-in-out infinite alternate;
+}
+/* Sweeping aurora arcs and intersecting energy lines. */
+#kichiguy-fog .fog-bank:nth-child(2){
+  inset:-18vh -18vw;
+  opacity:.85;
+  background:
+    radial-gradient(ellipse at 0% 65%,transparent 0 33%,#7600ff00 36%,#e237ff70 38%,#ff80e9c9 39.1%,#fdf4ffbc 39.5%,#ff2e8a65 40%,transparent 44%),
+    radial-gradient(ellipse at 104% 31%,transparent 0 32%,#02deff00 35%,#15d8ff80 37%,#a6fff6d8 38%,#0be4de75 39.4%,#0a6dfc16 41%,transparent 44%),
+    linear-gradient(145deg,transparent 33%,#ff8dca55 33.5%,#ffc5eea0 33.7%,transparent 34%,transparent 66%,#7287ff48 66.3%,#8ef6ffb0 66.5%,transparent 66.8%),
+    linear-gradient(40deg,transparent 23%,#ffe27777 23.2%,#fff1a6aa 23.4%,transparent 23.6%,transparent 78%,#7dffba8c 78.2%,#baffb8a0 78.4%,transparent 78.7%);
+}
+/* Irregularly scattered stars: no repeating tile, no JS, no particle DOM. */
+#kichiguy-fog .fog-bank:nth-child(3){
+  inset:0;
+  opacity:.92;
+  background:
+    radial-gradient(circle at 9.15% 33.32%,#fff5ffef 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 4.17% 32.59%,#fff5ffef 0 0.80px,transparent 1.9px),
+    radial-gradient(circle at 53.60% 50.24%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 4.1px),
+    radial-gradient(circle at 39.35% 1.43%,#dcffff9c 0 0.65px,transparent 1.5px),
+    radial-gradient(circle at 66.25% 63.09%,#d3ffed75 0 0.65px,transparent 1.3px),
+    radial-gradient(circle at 69.86% 24.42%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.0px),
+    radial-gradient(circle at 89.52% 40.41%,#fff0b5c7 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 37.89% 77.20%,#fff5ffef 0 0.90px,transparent 2.2px),
+    radial-gradient(circle at 77.14% 89.69%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.7px),
+    radial-gradient(circle at 40.64% 37.51%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 4.0px),
+    radial-gradient(circle at 36.67% 22.30%,#fff5ffef 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 62.74% 10.51%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 4.4px),
+    radial-gradient(circle at 62.15% 2.40%,#dcffff75 0 0.55px,transparent 1.6px),
+    radial-gradient(circle at 93.61% 70.63%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
+    radial-gradient(circle at 39.78% 53.11%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
+    radial-gradient(circle at 30.62% 48.97%,#fff0b5 0 2.10px,#ffb85d70 2.60px,transparent 4.6px),
+    radial-gradient(circle at 56.77% 87.54%,#d3ffedef 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 30.62% 60.21%,#d3ffed9c 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 28.70% 8.29%,#fff5ffef 0 0.55px,transparent 1.7px),
+    radial-gradient(circle at 54.76% 65.10%,#d3ffedc7 0 0.90px,transparent 2.1px),
+    radial-gradient(circle at 62.57% 67.19%,#fff5ffef 0 0.90px,transparent 2.2px),
+    radial-gradient(circle at 92.36% 3.80%,#e8d4ffc7 0 0.80px,transparent 1.6px),
+    radial-gradient(circle at 33.87% 81.13%,#d3ffed9c 0 0.65px,transparent 1.9px),
+    radial-gradient(circle at 78.33% 75.37%,#e8d4ffef 0 0.65px,transparent 1.7px),
+    radial-gradient(circle at 99.00% 24.17%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 2.1px),
+    radial-gradient(circle at 15.77% 15.77%,#e8d4ff 0 2.10px,#b375ff70 2.60px,transparent 5.0px),
+    radial-gradient(circle at 88.28% 89.45%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 4.0px),
+    radial-gradient(circle at 86.55% 99.00%,#fff5ffef 0 0.90px,transparent 2.9px),
+    radial-gradient(circle at 96.81% 81.52%,#e8d4ff9c 0 0.55px,transparent 1.6px),
+    radial-gradient(circle at 14.52% 63.58%,#fff5ffef 0 0.90px,transparent 2.4px),
+    radial-gradient(circle at 73.65% 11.71%,#e8d4ff9c 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 5.60% 65.38%,#fff0b5c7 0 0.55px,transparent 1.2px),
+    radial-gradient(circle at 50.36% 47.90%,#fff0b5c7 0 0.65px,transparent 1.5px),
+    radial-gradient(circle at 8.34% 18.98%,#dcffffef 0 0.65px,transparent 1.7px),
+    radial-gradient(circle at 78.68% 62.80%,#dcffff 0 1.10px,#23dbff70 1.60px,transparent 2.4px),
+    radial-gradient(circle at 99.00% 74.82%,#dcffff 0 1.40px,#23dbff70 1.90px,transparent 3.0px),
+    radial-gradient(circle at 65.41% 83.04%,#d3ffed 0 1.40px,#36ffac70 1.90px,transparent 3.9px),
+    radial-gradient(circle at 96.20% 17.67%,#d3ffed 0 1.10px,#36ffac70 1.60px,transparent 3.3px),
+    radial-gradient(circle at 13.72% 6.85%,#dcffff 0 2.10px,#23dbff70 2.60px,transparent 4.8px),
+    radial-gradient(circle at 93.71% 79.82%,#d3ffed9c 0 0.65px,transparent 1.3px),
+    radial-gradient(circle at 45.53% 55.89%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 6.4px),
+    radial-gradient(circle at 4.58% 67.45%,#fff0b5ef 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 99.00% 61.48%,#e8d4ff 0 1.40px,#b375ff70 1.90px,transparent 3.8px),
+    radial-gradient(circle at 26.48% 18.42%,#fff5ffef 0 0.55px,transparent 1.7px),
+    radial-gradient(circle at 9.10% 18.04%,#fff0b5c7 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 99.00% 73.05%,#e8d4ffef 0 0.55px,transparent 1.5px),
+    radial-gradient(circle at 62.83% 59.09%,#e8d4ff9c 0 0.90px,transparent 2.3px),
+    radial-gradient(circle at 7.27% 77.19%,#d3ffed9c 0 0.80px,transparent 2.3px),
+    radial-gradient(circle at 14.95% 4.35%,#fff0b59c 0 0.90px,transparent 2.1px),
+    radial-gradient(circle at 1.00% 10.93%,#e8d4ff75 0 0.90px,transparent 2.7px),
+    radial-gradient(circle at 95.22% 79.10%,#d3ffed 0 2.10px,#36ffac70 2.60px,transparent 5.7px),
+    radial-gradient(circle at 80.97% 48.29%,#fff0b5 0 1.40px,#ffb85d70 1.90px,transparent 2.9px),
+    radial-gradient(circle at 9.65% 75.69%,#fff0b5ef 0 0.55px,transparent 1.1px),
+    radial-gradient(circle at 7.91% 23.33%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.7px),
+    radial-gradient(circle at 16.07% 66.20%,#fff5ff 0 1.10px,#ff5ac470 1.60px,transparent 2.9px),
+    radial-gradient(circle at 77.25% 21.88%,#e8d4ff 0 1.10px,#b375ff70 1.60px,transparent 3.4px),
+    radial-gradient(circle at 28.23% 83.25%,#d3ffedc7 0 0.65px,transparent 1.4px),
+    radial-gradient(circle at 60.63% 34.64%,#d3ffedef 0 0.65px,transparent 2.1px);
+}
+/* Dark field is concentrated behind the central reading area only. */
+#kichiguy-fog::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 43%,#090619ec 0%,#090619c9 23%,#0a061d7e 43%,#10091d22 70%,transparent 94%);
+}
+@keyframes kichi-rainbow-sweep{
+  from{transform:translate3d(-4vw,-3vh,0) rotate(-3deg)}
+  to{transform:translate3d(4vw,3vh,0) rotate(3deg)}
+}
+@media(max-width:700px){
+  #kichiguy-fog .fog-bank:nth-child(1){opacity:.91;animation-duration:32s}
+  #kichiguy-fog .fog-bank:nth-child(2){opacity:.74}
+  #kichiguy-fog .fog-bank:nth-child(3){opacity:.85}
+  #kichiguy-fog::after{
+    background:radial-gradient(ellipse at 50% 43%,#090619e5 0%,#090619c2 23%,#0a061d79 43%,#10091d20 72%,transparent 98%);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #kichiguy-fog .fog-bank{animation:none!important}
+}
+
+/* V4 — continuous flowing motion; only compositor-friendly transforms. */
+#kichiguy-fog .fog-bank{
+  will-change:transform;
+}
+#kichiguy-fog .fog-bank:nth-child(1){
+  inset:-21vh -25vw;
+  animation:kichi-flow-lasers 11s linear infinite;
+}
+#kichiguy-fog .fog-bank:nth-child(2){
+  inset:-17vh -20vw;
+  animation:kichi-flow-aurora 17s linear infinite;
+}
+#kichiguy-fog .fog-bank:nth-child(3){
+  inset:-9vh -9vw;
+  animation:kichi-flow-stardust 24s linear infinite;
+}
+@keyframes kichi-flow-lasers{
+  0%{transform:translate3d(0.000vw,5.000vh,0) rotate(3.952deg) scale(1.0081)}
+  6.25%{transform:translate3d(3.444vw,4.619vh,0) rotate(5.863deg) scale(1.0193)}
+  12.5%{transform:translate3d(6.364vw,3.536vh,0) rotate(6.880deg) scale(1.0332)}
+  18.75%{transform:translate3d(8.315vw,1.913vh,0) rotate(6.850deg) scale(1.0478)}
+  25%{transform:translate3d(9.000vw,0.000vh,0) rotate(5.777deg) scale(1.0608)}
+  31.25%{transform:translate3d(8.315vw,-1.913vh,0) rotate(3.825deg) scale(1.0703)}
+  37.5%{transform:translate3d(6.364vw,-3.536vh,0) rotate(1.290deg) scale(1.0748)}
+  43.75%{transform:translate3d(3.444vw,-4.619vh,0) rotate(-1.441deg) scale(1.0736)}
+  50%{transform:translate3d(0.000vw,-5.000vh,0) rotate(-3.952deg) scale(1.0669)}
+  56.25%{transform:translate3d(-3.444vw,-4.619vh,0) rotate(-5.863deg) scale(1.0557)}
+  62.5%{transform:translate3d(-6.364vw,-3.536vh,0) rotate(-6.880deg) scale(1.0418)}
+  68.75%{transform:translate3d(-8.315vw,-1.913vh,0) rotate(-6.850deg) scale(1.0272)}
+  75%{transform:translate3d(-9.000vw,-0.000vh,0) rotate(-5.777deg) scale(1.0142)}
+  81.25%{transform:translate3d(-8.315vw,1.913vh,0) rotate(-3.825deg) scale(1.0047)}
+  87.5%{transform:translate3d(-6.364vw,3.536vh,0) rotate(-1.290deg) scale(1.0002)}
+  93.75%{transform:translate3d(-3.444vw,4.619vh,0) rotate(1.441deg) scale(1.0014)}
+  100%{transform:translate3d(0.000vw,5.000vh,0) rotate(3.952deg) scale(1.0081)}
+}
+@keyframes kichi-flow-aurora{
+  0%{transform:translate3d(5.255vw,-4.120vh,0) rotate(1.340deg) scale(1.0884)}
+  6.25%{transform:translate3d(3.391vw,-5.972vh,0) rotate(-0.204deg) scale(1.0897)}
+  12.5%{transform:translate3d(1.011vw,-6.915vh,0) rotate(-1.718deg) scale(1.0842)}
+  18.75%{transform:translate3d(-1.523vw,-6.805vh,0) rotate(-2.969deg) scale(1.0727)}
+  25%{transform:translate3d(-3.825vw,-5.659vh,0) rotate(-3.769deg) scale(1.0570)}
+  31.25%{transform:translate3d(-5.545vw,-3.652vh,0) rotate(-3.995deg) scale(1.0395)}
+  37.5%{transform:translate3d(-6.421vw,-1.089vh,0) rotate(-3.612deg) scale(1.0229)}
+  43.75%{transform:translate3d(-6.319vw,1.640vh,0) rotate(-2.680deg) scale(1.0095)}
+  50%{transform:translate3d(-5.255vw,4.120vh,0) rotate(-1.340deg) scale(1.0016)}
+  56.25%{transform:translate3d(-3.391vw,5.972vh,0) rotate(0.204deg) scale(1.0003)}
+  62.5%{transform:translate3d(-1.011vw,6.915vh,0) rotate(1.718deg) scale(1.0058)}
+  68.75%{transform:translate3d(1.523vw,6.805vh,0) rotate(2.969deg) scale(1.0173)}
+  75%{transform:translate3d(3.825vw,5.659vh,0) rotate(3.769deg) scale(1.0330)}
+  81.25%{transform:translate3d(5.545vw,3.652vh,0) rotate(3.995deg) scale(1.0505)}
+  87.5%{transform:translate3d(6.421vw,1.089vh,0) rotate(3.612deg) scale(1.0671)}
+  93.75%{transform:translate3d(6.319vw,-1.640vh,0) rotate(2.680deg) scale(1.0805)}
+  100%{transform:translate3d(5.255vw,-4.120vh,0) rotate(1.340deg) scale(1.0884)}
+}
+@keyframes kichi-flow-stardust{
+  0%{transform:translate3d(-4.091vw,-2.299vh,0) rotate(-1.350deg) scale(1.0094)}
+  6.25%{transform:translate3d(-4.880vw,-0.872vh,0) rotate(-1.254deg) scale(1.0056)}
+  12.5%{transform:translate3d(-4.925vw,0.689vh,0) rotate(-0.966deg) scale(1.0025)}
+  18.75%{transform:translate3d(-4.221vw,2.144vh,0) rotate(-0.532deg) scale(1.0006)}
+  25%{transform:translate3d(-2.874vw,3.273vh,0) rotate(-0.017deg) scale(1.0000)}
+  31.25%{transform:translate3d(-1.090vw,3.904vh,0) rotate(0.501deg) scale(1.0010)}
+  37.5%{transform:translate3d(0.861vw,3.940vh,0) rotate(0.943deg) scale(1.0034)}
+  43.75%{transform:translate3d(2.680vw,3.377vh,0) rotate(1.241deg) scale(1.0067)}
+  50%{transform:translate3d(4.091vw,2.299vh,0) rotate(1.350deg) scale(1.0106)}
+  56.25%{transform:translate3d(4.880vw,0.872vh,0) rotate(1.254deg) scale(1.0144)}
+  62.5%{transform:translate3d(4.925vw,-0.689vh,0) rotate(0.966deg) scale(1.0175)}
+  68.75%{transform:translate3d(4.221vw,-2.144vh,0) rotate(0.532deg) scale(1.0194)}
+  75%{transform:translate3d(2.874vw,-3.273vh,0) rotate(0.017deg) scale(1.0200)}
+  81.25%{transform:translate3d(1.090vw,-3.904vh,0) rotate(-0.501deg) scale(1.0190)}
+  87.5%{transform:translate3d(-0.861vw,-3.940vh,0) rotate(-0.943deg) scale(1.0166)}
+  93.75%{transform:translate3d(-2.680vw,-3.377vh,0) rotate(-1.241deg) scale(1.0133)}
+  100%{transform:translate3d(-4.091vw,-2.299vh,0) rotate(-1.350deg) scale(1.0094)}
+}
+@media(max-width:700px){
+  #kichiguy-fog .fog-bank:nth-child(1){animation-duration:13s}
+  #kichiguy-fog .fog-bank:nth-child(2){animation-duration:19s}
+  #kichiguy-fog .fog-bank:nth-child(3){animation-duration:28s}
+}
+@media(prefers-reduced-motion:reduce){
+  #kichiguy-fog .fog-bank{animation:none!important;will-change:auto}
+}
+
+/* Two off-beat comets: a compact white head, colorful trailing tail. */
+#kichiguy-fog .fog-bank:nth-child(3)::before,
+#kichiguy-fog .fog-bank:nth-child(3)::after{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:clamp(185px,48vmin,390px);
+  height:7px;
+  border-radius:50%;
+  pointer-events:none;
+  opacity:0;
+  transform-origin:right center;
+  will-change:transform,opacity;
+}
+#kichiguy-fog .fog-bank:nth-child(3)::before{
+  background:radial-gradient(ellipse at 98% 50%,#fff 0 2px,#d6ffff 3px,#5cdeff 5px,transparent 10px),linear-gradient(90deg,transparent 0%,#7c8cff20 22%,#92e5ff96 63%,#e5ffff 94%,#fff 100%);
+  box-shadow:0 0 12px #78f3ff88;
+  animation:kichi-meteor-one 11.7s linear infinite;
+  animation-delay:-4.1s;
+}
+#kichiguy-fog .fog-bank:nth-child(3)::after{
+  width:clamp(150px,39vmin,315px);
+  height:5px;
+  background:radial-gradient(ellipse at 98% 50%,#fff 0 2px,#ffe7ff 3px,#ff76d9 4px,transparent 8px),linear-gradient(90deg,transparent 0%,#ac53ff22 20%,#fb74da99 63%,#ffe6e7 94%,#fff 100%);
+  box-shadow:0 0 10px #ffa9e880;
+  animation:kichi-meteor-two 16.1s linear infinite;
+  animation-delay:-9.7s;
+}
+@keyframes kichi-meteor-one{
+  0%,66%{opacity:0;transform:translate3d(110vw,-16vh,0) rotate(137deg)}
+  68%{opacity:1;transform:translate3d(100vw,-7vh,0) rotate(137deg)}
+  78%{opacity:1;transform:translate3d(19vw,72vh,0) rotate(137deg)}
+  82%,100%{opacity:0;transform:translate3d(-14vw,105vh,0) rotate(137deg)}
+}
+@keyframes kichi-meteor-two{
+  0%,60%{opacity:0;transform:translate3d(-30vw,3vh,0) rotate(28deg)}
+  62%{opacity:1;transform:translate3d(-12vw,12vh,0) rotate(28deg)}
+  70%{opacity:1;transform:translate3d(82vw,49vh,0) rotate(28deg)}
+  73%,100%{opacity:0;transform:translate3d(119vw,64vh,0) rotate(28deg)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  #kichiguy-fog .fog-bank:nth-child(3)::before,
+  #kichiguy-fog .fog-bank:nth-child(3)::after{animation:none!important;will-change:auto;opacity:0}
+}
+
+/* Randomized meteors, isolated in the decorative background. */
+#kichiguy-fog[data-random-meteors="1"] .fog-bank:nth-child(3)::before,
+#kichiguy-fog[data-random-meteors="1"] .fog-bank:nth-child(3)::after{display:none!important}
+#kichiguy-fog .kichi-meteor-layer{
+  position:absolute;inset:0;overflow:hidden;pointer-events:none;
+}
+#kichiguy-fog .kichi-meteor{
+  display:block;position:absolute;top:0;left:0;
+  width:var(--length);height:var(--thick);
+  margin-left:calc(-1 * var(--length));margin-top:calc(-.5 * var(--thick));
+  border-radius:100%;
+  background:linear-gradient(90deg,transparent 0%,transparent 5%,var(--glow) 62%,var(--core) 90%,#fff 100%);
+  transform-origin:right center;
+  filter:drop-shadow(0 0 5px var(--glow));
+  animation:kichi-meteor-flight-v8 var(--duration) linear both;
+  pointer-events:none;
+}
+#kichiguy-fog .kichi-meteor::after{
+  content:"";position:absolute;right:calc(-.5 * var(--head));top:50%;
+  width:var(--head);height:var(--head);transform:translateY(-50%);
+  border-radius:50%;background:radial-gradient(circle,#fff 0 28%,var(--core) 43%,var(--glow) 60%,transparent 74%);
+  box-shadow:0 0 7px var(--glow);
+}
+
+
+@keyframes kichi-meteor-flight-v8{
+  0%{opacity:0;transform:translate3d(var(--sx),var(--sy),0) rotate(var(--angle))}
+  9%{opacity:1}
+  85%{opacity:1}
+  100%{opacity:0;transform:translate3d(var(--ex),var(--ey),0) rotate(var(--angle))}
+}
+@media(prefers-reduced-motion:reduce){
+  #kichiguy-fog .kichi-meteor-layer{display:none!important}
+}
+
+/* V11: never fade a visible meteor. Every object exits completely. */
+@keyframes kichi-meteor-flight-v8{
+  0%{opacity:1;transform:translate3d(var(--sx),var(--sy),0) rotate(var(--angle))}
+  100%{opacity:1;transform:translate3d(var(--ex),var(--ey),0) rotate(var(--angle))}
+}
+
+@keyframes kichi-meteor-one{
+  0%,64%{opacity:0;transform:translate3d(140vw,-35vh,0) rotate(137deg)}
+  64.01%{opacity:1;transform:translate3d(140vw,-35vh,0) rotate(137deg)}
+  87%{opacity:1;transform:translate3d(-80vw,160vh,0) rotate(137deg)}
+  87.01%,100%{opacity:0;transform:translate3d(-80vw,160vh,0) rotate(137deg)}
+}
+@keyframes kichi-meteor-two{
+  0%,57%{opacity:0;transform:translate3d(-60vw,-15vh,0) rotate(28deg)}
+  57.01%{opacity:1;transform:translate3d(-60vw,-15vh,0) rotate(28deg)}
+  78%{opacity:1;transform:translate3d(185vw,110vh,0) rotate(28deg)}
+  78.01%,100%{opacity:0;transform:translate3d(185vw,110vh,0) rotate(28deg)}
+}
+
+#kichiguy-fog::after{z-index:2}
+#kichiguy-fog .kichi-meteor-layer{z-index:auto}
+#kichiguy-fog .kichi-meteor{z-index:1}
+#kichi-asteroid-foreground{
+  position:fixed;inset:0;overflow:hidden;pointer-events:none;
+  z-index:1800;contain:layout paint;
+}
+#kichi-asteroid-foreground .kichi-rare-asteroid{
+  position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;
+  object-fit:fill;pointer-events:none;
+}
+@media(prefers-reduced-motion:reduce){
+  #kichi-asteroid-foreground{display:none!important}
+}
