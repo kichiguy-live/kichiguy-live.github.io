@@ -847,6 +847,18 @@ const kichiSlotList = [
     "image": "images/embedded/538b18ba0b980144.jpg",
     "memo": "",
     "alias": "ケロロ軍曹"
+  },
+  {
+    "id": 71,
+    "name": "パチスロ ガン×ソード",
+    "maker": "高砂電器産業",
+    "status": "current",
+    "year": 2015,
+    "group": "コナミグループ",
+    "manufacturer": "",
+    "image": "images/embedded/gunsword.jpg",
+    "memo": "",
+    "alias": "ガンソード GUN×SWORD GUN SWORD"
   }
 ];
 const kichiSpecsById = {
@@ -1339,5 +1351,12 @@ const kichiSpecsById = {
     "タイプ": "ART",
     "純増": "約2.0枚/G",
     "機械割": "98.0%〜115.3%"
+  },
+  "71": {
+    "メーカー": "高砂電器産業",
+    "導入年月日": "2015-06-08",
+    "タイプ": "AT",
+    "純増": "約2.8枚/G",
+    "機械割": "96.8%〜110.23%"
   }
 };
